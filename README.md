@@ -1,86 +1,58 @@
-# 🌸 Niñez Segura - Derechos de la Primera Infancia y la Niñez
+# 🌸 Niñez Segura - Prevención de Violencia y Crianza Respetuosa
 
-Sitio web educativo e interactivo diseñado para promover, sensibilizar y defender los derechos de las niñas, niños y la primera infancia (0 a 12 años).
+Portal interactivo y educativo dedicado a la **erradicación del castigo corporal, la prevención de todas las formas de violencia infantil** y la promoción activa de la **crianza respetuosa y afectuosa** en la primera infancia y la niñez (0 a 12 años).
 
 🌐 **Sitio Web en Vivo:** [https://sheyla-p.github.io/nines-segura/](https://sheyla-p.github.io/nines-segura/)
 
 ---
 
-## 🎨 Identidad Visual y Estilo
+## 🎯 Enfoque Central
 
-- **Paleta de Colores Pastel:**
-  - **Lila Pastel:** `#E8D7FF`, `#D6BBFB`, `#7E56D8` (ternura, calidez y afecto).
-  - **Celeste Pastel:** `#BAE6FD`, `#7DD3FC`, `#0284C7` (confianza, serenidad y protección).
-- **Tipografía:** *Plus Jakarta Sans* y *Quicksand*.
-- **Diseño:** 100% responsivo para móviles, tablets y computadoras de escritorio.
-
----
-
-## 📚 Secciones del Proyecto
-
-1. **Portada / Hero:**
-   - Presentación de la iniciativa con estadísticas clave del desarrollo infantil temprano.
-   - Tarjetas flotantes y fotografía de niñas y niños en entornos seguros.
-2. **Primera Infancia (0 a 5 años):**
-   - Enfoque en los primeros 1.000 días de vida.
-   - Neurodesarrollo y estimulación temprana.
-   - Nutrición integral y controles pediátricos.
-   - Vínculo de apego seguro en la familia.
-3. **Derechos Fundamentales (con Filtros y Modal Detallado):**
-   - 🩺 Derecho a la Vida, Salud y Nutrición.
-   - 🌸 Derecho a la Identidad y a una Familia.
-   - 🪁 Derecho al Juego y a la Recreación.
-   - 📚 Derecho a la Educación Inclusiva.
-   - 🛡️ Derecho a la Protección contra la Violencia y el Maltrato.
-   - 🗣️ Derecho a la Participación y a ser Escuchados.
-4. **Decálogo Interactivo de Crianza con Respeto:**
-   - Evaluador interactivo de hábitos protectores con barra de progreso en vivo.
-5. **Canales de Ayuda y Emergencia:**
-   - Teléfonos de emergencia y asesoría legal/psicológica.
-   - Referencia al principio del *Interés Superior del Niño* (CDN - Art. 3).
+1. **Prevención de la Violencia Infantil:**
+   - Erradicación del castigo corporal, palmadas, humillaciones y agresiones verbales.
+   - Identificación de los 4 tipos de violencia: Física, Psicológica/Verbal, Negligencia y Digital.
+   - Señales de alerta e impacto del estrés tóxico en la arquitectura cerebral.
+2. **Crianza Respetuosa con Ternura:**
+   - Los 4 pilares: Conectar antes de corregir, Límites claros sin violencia, Validación emocional y El adulto como modelo de regulación.
+   - Herramienta práctica paso a paso: ¿Qué hacer en situaciones cotidianas (rabietas, desorden, agresividad infantil, comidas) en lugar de gritar o pegar?
+3. **Mitos y Realidades:**
+   - Desmontando creencias populares sobre "la palmada a tiempo", el llanto y la autoridad basada en el miedo.
+4. **Pacto por un Hogar Seguro:**
+   - Evaluador interactivo de compromisos protectores con barra de avance en tiempo real.
+5. **Rutas de Protección y Ayuda:**
+   - Líneas oficiales y gratuitas de emergencia y orientación psicológica.
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## 🎨 Paleta de Colores
+
+- **Lila Pastel:** `#E8D7FF`, `#D6BBFB`, `#7E56D8` (calidez, afecto y ternura).
+- **Celeste Pastel:** `#BAE6FD`, `#7DD3FC`, `#0284C7` (protección, calma y confianza).
+
+---
+
+## 🛠️ Tecnologías
 
 - **React 19**
 - **Vite 8**
-- **CSS3 Moderno** (Variables CSS, Flexbox, CSS Grid, Glassmorphism, Animaciones)
-- **Oxlint** para análisis estático de código
-- **GitHub Actions** para despliegue automático continuo en GitHub Pages
+- **CSS3 Moderno** (Flexbox, Grid, Animaciones, Glassmorphism)
+- **Oxlint** para calidad de código
+- **GitHub Actions** para despliegue automático continuo
 
 ---
 
-## 🚀 Cómo Ejecutar el Proyecto Localmente
+## 🚀 Instalación y Desarrollo Local
 
-1. Clonar el repositorio:
-   ```bash
-   git clone https://github.com/SHEYLA-P/nines-segura.git
-   cd nines-segura
-   ```
+```bash
+# 1. Clonar el repositorio
+git clone https://github.com/SHEYLA-P/nines-segura.git
 
-2. Instalar dependencias:
-   ```bash
-   npm install
-   ```
+# 2. Entrar a la carpeta
+cd nines-segura
 
-3. Iniciar el servidor de desarrollo:
-   ```bash
-   npm run dev
-   ```
+# 3. Instalar dependencias
+npm install
 
-4. Compilar para producción:
-   ```bash
-   npm run build
-   ```
-
-5. Ejecutar linter:
-   ```bash
-   npm run lint
-   ```
-
----
-
-## 📄 Licencia
-
-Este proyecto ha sido desarrollado con fines educativos y de concientización comunitaria.
+# 4. Iniciar servidor local
+npm run dev
+```

@@ -1,142 +1,204 @@
 /**
- * Información de los Derechos Fundamentales de la Primera Infancia y la Niñez
+ * Datos y recursos enfocados en la Prevención de la Violencia y la Crianza Respetuosa
  */
 
-export const rightsList = [
+// Pilares de la Crianza Respetuosa
+export const parentingPillars = [
   {
     id: 1,
-    category: 'infancia',
-    badge: 'Primera Infancia (0 - 5 años)',
-    title: 'Derecho a la Vida, Salud y Nutrición',
-    tagline: 'Crecer sanos, nutridos y con atención médica oportuna',
-    description: 'Cada bebé y niña/niño pequeño tiene derecho a una atención prenatal de calidad, lactancia materna exclusiva, vacunas al día, alimentación balanceada y un entorno higiénico que asegure su óptimo desarrollo físico y cerebral.',
-    detail: 'Durante los primeros años, el sistema inmunológico y el cerebro están en su periodo de mayor plasticidad. Asegurar controles de niño sano, desparasitación, hierro y micronutrientes previene la anemia crónica y la desnutrición infantil.',
-    quote: 'Los primeros 1.000 días de vida definen la base de la salud para toda la existencia.',
-    image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80',
-    icon: '🩺',
+    icon: '🤝',
     theme: 'lilac',
+    title: 'Conectar antes de Corregir',
+    subtitle: 'El apego seguro como base de la cooperación',
+    summary: 'Un niño que se siente comprendido y a salvo está biológicamente más dispuesto a escuchar y aprender.',
+    detail: 'Cuando un niño está desbordado emocionalmente, su cerebro racional se desconecta. Si intervenimos con gritos o amenazas, aumentamos el estrés tóxico. Al calmarnos primero nosotros y brindarle contención física o palabras suaves, le permitimos regularse para luego reflexionar sobre lo ocurrido.',
     actions: [
-      'Controles médicos pediátricos periódicos',
-      'Esquema completo y oportuno de vacunación',
-      'Lactancia materna y alimentación balanceada con agua segura'
-    ]
+      'Agacharse a su altura visual y hablar con tono sereno',
+      'Abrazar o acompañar en silencio hasta que pase el desborde',
+      'Dialogar sobre lo ocurrido una vez que ambos estén tranquilos'
+    ],
+    quote: 'No puedes enseñarle calma a un niño perdiendo tú el control.'
   },
   {
     id: 2,
-    category: 'todos',
-    badge: 'Universal',
-    title: 'Derecho a la Identidad y a una Familia',
-    tagline: 'Tener un nombre, una nacionalidad y un hogar con amor',
-    description: 'Desde el momento de nacer, todo niño debe ser registrado gratuitamente, tener un nombre propio, pertenecer a una nacionalidad y contar con el cuidado de una familia que le brinde apego seguro y afecto sincero.',
-    detail: 'El registro de nacimiento otorga visibilidad jurídica ante el Estado, abriendo las puertas a la salud pública, la educación y la protección contra la trata y la apatridia.',
-    quote: 'Una familia amorosa es el primer refugio y la mejor escuela de un niño.',
-    image: 'https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=80',
-    icon: '🌸',
+    icon: '🛡️',
     theme: 'celeste',
+    title: 'Límites Claros sin Violencia',
+    subtitle: 'Firmeza con ternura, nunca con humillación',
+    summary: 'Los límites no son castigos; son vallas de contención que le dan seguridad y estructura al niño.',
+    detail: 'Poner límites con respeto significa anticipar normas claras con amabilidad y sostenerlas con firmeza. Decir "No" no requiere gritar ni golpear. Explicar el motivo en pocas palabras acorde a su edad le enseña la consecuencia lógica y el cuidado de los demás.',
     actions: [
-      'Inscripción gratuita e inmediata en el registro civil',
-      'Cuidado amoroso sin negligencia ni abandono',
-      'Preservación de sus lazos familiares y culturales'
-    ]
+      'Establecer acuerdos previos antes de salir o iniciar actividades',
+      'Enfocarse en lo que sí se puede hacer ("Puedes pintar en esta hoja, no en la pared")',
+      'Mantener la coherencia entre lo que se dice y lo que se hace'
+    ],
+    quote: 'Los límites protegen; los castigos corporales hieren.'
   },
   {
     id: 3,
-    category: 'infancia',
-    badge: 'Fundamental',
-    title: 'Derecho al Juego y a la Recreación',
-    tagline: 'Jugar no es perder el tiempo, es la forma en que los niños aprenden',
-    description: 'El juego estimula la creatividad, la coordinación motriz, la gestión de emociones y la interacción con sus pares. La Convención sobre los Derechos del Niño reconoce el juego como un derecho vital innegociable.',
-    detail: 'Al jugar libremente, los niños exploran el mundo, ensayan roles sociales, resuelven problemas, desarrollan el lenguaje y liberan tensiones emocionales de manera saludable.',
-    quote: 'El juego es el trabajo más serio de la infancia.',
-    image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80',
-    icon: '🪁',
+    icon: '🧠',
     theme: 'lilac',
+    title: 'Validación Emocional',
+    subtitle: 'Todas las emociones son válidas, no todas las conductas',
+    summary: 'Permitir que exprese enojo, frustración o tristeza sin castigarlo por sentir.',
+    detail: 'Decirle a un niño "no llores", "los niños fuertes no se quejan" o castigarlo por tener una rabieta le enseña a reprimir o temer sus emociones. Enseñar inteligencia emocional implica nombrar la emoción ("veo que estás muy frustrado porque terminó el juego") y guiar la conducta ("está bien enojarse, pero no está bien golpear o lanzar cosas").',
     actions: [
-      'Parques y espacios públicos seguros y limpios',
-      'Tiempo diario para el juego libre sin pantallas digitales',
-      'Actividades artísticas, motrices y musicales acordes a su edad'
-    ]
+      'Nombrar lo que el niño está experimentando',
+      'Evitar la burla, la minimización o el sarcasmo',
+      'Enseñar alternativas de descarga: respirar, dibujar el enojo o pedir un abrazo'
+    ],
+    quote: 'Validar sus emociones es validar su propia dignidad humana.'
   },
   {
     id: 4,
-    category: 'ninez',
-    badge: 'Niñez (6 - 12 años)',
-    title: 'Derecho a la Educación Inclusiva y de Calidad',
-    tagline: 'Descubrir el mundo a través del conocimiento y la curiosidad',
-    description: 'Acceso a una educación gratuita, equitativa y adaptada a sus necesidades singulares. No solo transmite conocimientos, sino que enseña valores de empatía, convivencia pacífica, derechos humanos y respeto al medio ambiente.',
-    detail: 'La escuela debe ser un espacio seguro, libre de discriminación y bullying, donde los maestros inspiren el pensamiento crítico, la curiosidad científica y el amor por la lectura.',
-    quote: 'La educación es el boleto hacia un futuro lleno de oportunidades.',
-    image: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=80',
-    icon: '📚',
+    icon: '🌱',
     theme: 'celeste',
+    title: 'El Adulto como Modelo',
+    subtitle: 'Educar con el ejemplo diario',
+    summary: 'Los niños aprenden mucho más de lo que ven en nosotros que de lo que les decimos.',
+    detail: 'Si resolvemos nuestros conflictos adultos gritando, azotando puertas o insultando, ellos aprenderán que la fuerza y la agresión son las herramientas válidas para resolver desacuerdos. Practicar el autocuidado adulto y saber pedir disculpas cuando nos equivocamos les enseña responsabilidad y empatía.',
     actions: [
-      'Ingreso universal y permanencia escolar sin barreras',
-      'Apoyo pedagógico y atención a la diversidad',
-      'Fomento de la lectura, el arte y el pensamiento analítico'
-    ]
-  },
-  {
-    id: 5,
-    category: 'todos',
-    badge: 'Protección Prioritaria',
-    title: 'Derecho a la Protección contra la Violencia',
-    tagline: 'Crecer libres de maltrato, humillación y explotación',
-    description: 'Protección integral ante cualquier tipo de violencia física, psicológica, negligencia o acoso. Los niños merecen disciplina positiva basada en el diálogo y límites claros, nunca en el dolor ni el castigo corporal.',
-    detail: 'El castigo físico y el trato humillante generan estrés tóxico en el cerebro infantil, afectando el aprendizaje y la salud mental para siempre. Cero tolerancia a la violencia.',
-    quote: 'Ninguna forma de violencia hacia un niño puede justificarse como método de crianza.',
-    image: 'https://images.unsplash.com/photo-1471286174890-9c112ffca56a?auto=format&fit=crop&w=700&q=80',
-    icon: '🛡️',
-    theme: 'lilac',
-    actions: [
-      'Crianza basada en el diálogo y la empatía (sin golpes ni gritos)',
-      'Detección y denuncia inmediata de cualquier sospecha de maltrato',
-      'Entornos comunitarios y escolares seguros y protectores'
-    ]
-  },
-  {
-    id: 6,
-    category: 'ninez',
-    badge: 'Participación Ciudadana',
-    title: 'Derecho a Expresarse y ser Escuchados',
-    tagline: 'Su voz tiene valor en la familia, escuela y comunidad',
-    description: 'Los niños tienen derecho a formarse su propio juicio, emitir su opinión libremente y a que sus puntos de vista sean tomados en cuenta en todas las decisiones que afecten sus vidas, según su edad y madurez.',
-    detail: 'Fomentar la participación desde temprana edad construye personas con criterio propio, seguras de sí mismas y comprometidas con la vida cívica y democrática.',
-    quote: 'Escuchar a un niño con paciencia es enseñarle que su dignidad importa.',
-    image: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80',
-    icon: '🗣️',
-    theme: 'celeste',
-    actions: [
-      'Espacios de diálogo familiar cotidiano donde su voz cuente',
-      'Participación activa en consejos estudiantiles y comunitarios',
-      'Respeto por sus opiniones, dudas, miedos y propuestas'
-    ]
+      'Aprender a hacer una pausa antes de reaccionar',
+      'Pedir disculpas sinceras si en algún momento perdimos la paciencia',
+      'Resolver los desacuerdos entre adultos sin agresiones frente a ellos'
+    ],
+    quote: 'Tus hijos seguirán tu ejemplo, no tus consejos.'
   }
 ]
 
-export const habitsList = [
+// Tipos de Violencia contra la Niñez y Señales de Alerta
+export const violenceTypes = [
+  {
+    id: 'fisica',
+    title: 'Violencia Física y Castigo Corporal',
+    badge: 'Cero Tolerancia',
+    icon: '🚫',
+    theme: 'lilac',
+    description: 'Cualquier castigo en el que se utilice la fuerza física con la intención de causar cierto grado de dolor o malestar, por leve que sea (palmadas, golpes, tirones de pelo, sacudidas o quemaduras).',
+    impact: 'Genera miedo crónico, eleva el cortisol, altera el desarrollo de la amígdala cerebral y normaliza la agresión en sus relaciones futuras.',
+    signs: ['Moretones, quemaduras o marcas inexplicables', 'Sobresalto o miedo ante movimientos bruscos de adultos', 'Comportamientos agresivos hacia compañeros o animales']
+  },
+  {
+    id: 'psicologica',
+    title: 'Violencia Psicológica y Verbal',
+    badge: 'Heridas Invisibles',
+    icon: '🗣️',
+    theme: 'celeste',
+    description: 'Gritos sistemáticos, insultos, comparaciones denigrantes ("mira a tu hermano"), amenazas de abandono ("si no te portas bien te voy a regalar"), humillaciones públicas o indiferencia afectiva.',
+    impact: 'Destruye la autoestima, produce ansiedad infantil, depresión, dificultades de socialización e inseguridad profunda en la edad adulta.',
+    signs: ['Aislamiento repentino o mutismo selectivo', 'Baja autoestima y búsqueda constante de aprobación', 'Tristeza prolongada, llanto recurrente sin motivo aparente']
+  },
+  {
+    id: 'negligencia',
+    title: 'Negligencia y Omisión de Cuidados',
+    badge: 'Desprotección',
+    icon: '⚠️',
+    theme: 'lilac',
+    description: 'Falta de atención médica oportuna, privación de alimentos o agua, falta de higiene, falta de supervisión adecuada o dejar a menores sin cuidado adulto en situaciones de riesgo.',
+    impact: 'Desnutrición, retraso en el crecimiento y neurodesarrollo, deserción escolar y exposición a accidentes graves o abusos.',
+    signs: ['Pérdida de peso o señales visibles de desnutrición', 'Falta recurrente a la escuela o a controles médicos', 'Ropa inadecuada para el clima o falta notable de higiene']
+  },
+  {
+    id: 'digital',
+    title: 'Violencia Digital y Acoso Escolar (Bullying)',
+    badge: 'Prevención Activa',
+    icon: '📱',
+    theme: 'celeste',
+    description: 'Exposición a ciberacoso, intimidación entre pares, grooming, o exposición temprana a violencia explícita a través de pantallas y redes sociales sin supervisión.',
+    impact: 'Aislamiento social, trastornos del sueño, fobia escolar, cambios bruscos de humor y riesgo de autolesiones.',
+    signs: ['Angustia notable al usar o dejar el teléfono o tablet', 'Resistencia inexplicable a asistir a la escuela', 'Baja repentina en el rendimiento académico']
+  }
+]
+
+// Guía Práctica Interactiva: Situaciones Cotidianas
+export const everydayCases = [
+  {
+    id: 'rabieta',
+    title: 'Berrinche o Desborde en Público',
+    situation: 'Tu hijo de 3 años llora, grita y se tira al piso en el supermercado porque no le compraste un dulce.',
+    traditionalWay: 'Gritarle, sacudirlo, darle una palmada o amenazarlo con "te voy a dejar aquí con el policía".',
+    traditionalEffect: 'Aumenta su angustia y pánico; aprende que sus emociones son peligrosas y que la fuerza domina.',
+    respectfulWay: 'Agáchate a su lado, ofrece tu presencia con calma: "Sé que tienes muchas ganas de ese dulce y te da rabia no llevarlo hoy, pero no lo compraremos. Aquí estoy contigo". Espera a que baje la intensidad sin ceder al dulce.',
+    respectfulEffect: 'El niño aprende que sus emociones son toleradas por el adulto, el límite se mantiene firme y desarrolla autorregulación sin miedo.'
+  },
+  {
+    id: 'juguetes',
+    title: 'Negativa a Recoger los Juguetes',
+    situation: 'Es hora de cenar y tu hija de 5 años dice rotundamente: "¡No quiero guardar nada y no me importa!".',
+    traditionalWay: 'Amenazar: "¡Si no recoges ya tiro todo a la basura!" o quitarle cosas a gritos.',
+    traditionalEffect: 'Genera resentimiento y lucha de poder. Solo recoge por miedo, no por sentido de colaboración ni responsabilidad.',
+    respectfulWay: 'Anticipa y hazlo en equipo: "Faltan 5 minutos para cenar y los juguetes necesitan ir a descansar. ¿Quieres que guardemos primero los bloques azules o los peluches? Hagamos una carrera con música".',
+    respectfulEffect: 'Elimina la confrontación, fomenta la colaboración lúdica y enseña hábitos de responsabilidad sin fricción agresiva.'
+  },
+  {
+    id: 'agresion',
+    title: 'Cuando Pega, Muerde o Empuja',
+    situation: 'Tu hijo de 4 años empuja a su hermanito o a un compañero porque le quitó un juguete.',
+    traditionalWay: 'Pegarle de vuelta para "que sienta lo que se siente" y gritarle "¡Malo!".',
+    traditionalEffect: 'Contradicción absoluta: le enseñas que pegar está bien si eres más grande o estás enfadado.',
+    respectfulWay: 'Detén su mano con calma y firmeza: "Las manos no son para lastimar. Estás muy molesto porque querías jugar con ese auto. Te ayudo a pedir un turno o a buscar otro juguete". Atiende primero al niño lastimado.',
+    respectfulEffect: 'Pone un freno claro a la violencia sin agredir, modela cómo resolver conflictos y enseña empatía real hacia los demás.'
+  },
+  {
+    id: 'comida',
+    title: 'Rechazo a la Comida',
+    situation: 'La niña no quiere comer sus verduras en el almuerzo y cierra la boca con fuerza.',
+    traditionalWay: 'Obligarla a la fuerza abriéndole la boca, castigarla sentada horas o decirle "no te voy a querer si no comes".',
+    traditionalEffect: 'Crea aversión hacia la comida, trastornos de la conducta alimentaria y una relación traumática con el momento familiar.',
+    respectfulWay: 'Respetar sus señales de saciedad. Ofrecer platos variados y coloridos sin presionar: "Puedes probar un bocado si deseas; si ya estás llena lo guardamos para luego". Comer juntos los mismos alimentos como modelo.',
+    respectfulEffect: 'Fomenta una relación sana con los alimentos y respeta la autorregulación biológica del apetito.'
+  }
+]
+
+// Mitos y Realidades sobre la Violencia y la Crianza
+export const mythsAndFacts = [
   {
     id: 1,
-    title: 'Validar sus emociones a diario',
-    desc: 'Escuchar sus alegrías, frustraciones y temores sin juzgar ni minimizar lo que siente ("comprendo que estés enojado").'
+    myth: '"A mí me educaron con una palmada o con la chancla y salí bien."',
+    fact: 'No saliste bien gracias a los golpes, sino a pesar de ellos. La ciencia ha demostrado que el castigo físico no enseña habilidades sociales; solo enseña a temer al agresor y normaliza la violencia en la vida adulta.'
   },
   {
     id: 2,
-    title: 'Al menos 40 minutos de juego compartido',
-    desc: 'Compartir juegos libres en el suelo o al aire libre, sin teléfonos ni pantallas que distraigan la conexión.'
+    myth: '"La crianza respetuosa es dejar que los niños hagan lo que quieran."',
+    fact: 'Eso es negligencia o permisividad, no crianza respetuosa. La crianza respetuosa tiene límites muy claros, consistentes y firmes, con la diferencia de que se sostienen sin agresión física, gritos ni humillaciones.'
   },
   {
     id: 3,
-    title: 'Corregir con firmeza y cariño',
-    desc: 'Establecer límites claros y anticipados sin usar gritos, humillaciones ni ningún tipo de castigo físico.'
+    myth: '"Los bebés y niños pequeños lloran para manipular a los padres."',
+    fact: 'La manipulación requiere una función cerebral compleja que no existe en la primera infancia. El llanto infantil es un mecanismo biológico de supervivencia y un pedido genuino de auxilio, alimento o consuelo.'
   },
   {
     id: 4,
-    title: 'Alimentación balanceada y descanso oportuno',
-    desc: 'Cuidar sus horarios de sueño y ofrecer frutas, verduras, legumbres y agua natural todos los días.'
+    myth: '"Si no le pego o no le grito, en el futuro me va a faltar al respeto."',
+    fact: 'El respeto no se consigue imponiendo terror. Un niño criado con miedo suele rebelarse fuertemente en la adolescencia o callar por sumisión. El respeto genuino nace del trato digno recibido.'
+  }
+]
+
+// Compromiso / Decálogo de No Violencia en el Hogar
+export const nonViolenceHabits = [
+  {
+    id: 1,
+    title: 'Compromiso Cero Golpes ni Castigo Corporal',
+    desc: 'Erradicar cualquier palmada, jaloneo o pellizco. La integridad física de mi hija o hijo es sagrada e inviolable.'
+  },
+  {
+    id: 2,
+    title: 'Bajar el tono de voz y desterrar los gritos',
+    desc: 'Los gritos no educan, activan la respuesta de lucha o huida. Me comprometo a respirar antes de hablar en momentos de tensión.'
+  },
+  {
+    id: 3,
+    title: 'Cero insultos, comparaciones o humillaciones',
+    desc: 'Nunca usar apodos hirientes, compararlo con sus hermanos o amigos, ni amenazarlo con regalarlo o abandonarlo.'
+  },
+  {
+    id: 4,
+    title: 'Conectar visualmente y escuchar sin juzgar',
+    desc: 'Dedicar tiempo a mirarle a los ojos, escuchar sus inquietudes y permitirle expresar lo que siente con libertad.'
   },
   {
     id: 5,
-    title: 'Leer un cuento o conversar antes de dormir',
-    desc: 'Fomenta el vocabulario, estimula la imaginación y fortalece un vínculo de apego seguro e inolvidable.'
+    title: 'Buscar ayuda si siento que la paciencia me desborda',
+    desc: 'Reconocer cuando me siento agotado o sobrepasado y pedir apoyo a mi pareja, familia o profesionales de salud mental.'
   }
 ]

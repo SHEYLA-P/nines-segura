@@ -1,5 +1,5 @@
-export default function RightModal({ right, onClose }) {
-  if (!right) return null
+export default function RightModal({ item, onClose }) {
+  if (!item) return null
 
   return (
     <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true">
@@ -13,41 +13,63 @@ export default function RightModal({ right, onClose }) {
         </button>
 
         <div className="modal-header">
-          <div className="modal-icon-badge">{right.icon}</div>
+          <div className="modal-icon-badge">{item.icon}</div>
           <div>
-            <span className="modal-tag">{right.badge}</span>
-            <h3 className="modal-title">{right.title}</h3>
+            <span className="modal-tag">{item.badge || 'Crianza Respetuosa'}</span>
+            <h3 className="modal-title">{item.title}</h3>
           </div>
         </div>
 
         <div className="modal-body">
-          <img
-            src={right.image}
-            alt={right.title}
-            className="modal-img"
-          />
+          {item.subtitle && <p className="modal-tagline">{item.subtitle}</p>}
+          <p className="modal-desc">{item.summary || item.description}</p>
 
-          <p className="modal-tagline">{right.tagline}</p>
-          <p className="modal-desc">{right.description}</p>
-          <p className="modal-detail">{right.detail}</p>
+          {item.detail && (
+            <div className="modal-detail">
+              <strong>Profundización:</strong>
+              <p>{item.detail}</p>
+            </div>
+          )}
 
-          <div className="modal-actions-box">
-            <h4>Acciones concretas para garantizarlo:</h4>
-            <ul>
-              {right.actions.map((act, idx) => (
-                <li key={idx}>✓ {act}</li>
-              ))}
-            </ul>
-          </div>
+          {item.impact && (
+            <div className="modal-impact-box">
+              <strong>Impacto en el desarrollo infantil:</strong>
+              <p>{item.impact}</p>
+            </div>
+          )}
 
-          <blockquote className="modal-quote">
-            "{right.quote}"
-          </blockquote>
+          {item.actions && (
+            <div className="modal-actions-box">
+              <h4>¿Cómo aplicarlo en el día a día?:</h4>
+              <ul>
+                {item.actions.map((act, idx) => (
+                  <li key={idx}>✓ {act}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {item.signs && (
+            <div className="modal-signs-box">
+              <h4>Señales de alerta a observar:</h4>
+              <ul>
+                {item.signs.map((sign, idx) => (
+                  <li key={idx}>⚠️ {sign}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          {item.quote && (
+            <blockquote className="modal-quote">
+              "{item.quote}"
+            </blockquote>
+          )}
         </div>
 
         <div className="modal-footer">
           <button className="btn btn-primary" onClick={onClose}>
-            Entendido, ¡a proteger sus derechos! 🌸
+            Entendido, ¡cuidemos con respeto y amor! 🌸
           </button>
         </div>
       </div>
