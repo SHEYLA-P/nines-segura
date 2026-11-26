@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import { rightsList, habitsList } from './data/rightsData'
+import RightModal from './components/RightModal'
 import './App.css'
 
 function App() {
@@ -7,7 +9,7 @@ function App() {
   const [selectedRight, setSelectedRight] = useState(null)
 
   const toggleHabit = (id) => {
-    setCheckedHabits(prev => ({
+    setCheckedHabits((prev) => ({
       ...prev,
       [id]: !prev[id]
     }))
@@ -15,107 +17,18 @@ function App() {
 
   const completedCount = Object.values(checkedHabits).filter(Boolean).length
 
-  const rightsList = [
-    {
-      id: 1,
-      category: 'infancia',
-      badge: 'Primera Infancia (0 - 5 años)',
-      title: 'Derecho a la Vida, Salud y Nutrición',
-      tagline: 'Crecer sanos, nutridos y con atención médica oportuna',
-      description: 'Cada bebé y niña/niño pequeño tiene derecho a una atención prenatal de calidad, lactancia materna, vacunas al día, alimentación balanceada y un entorno higiénico que asegure su óptimo desarrollo físico y cerebral.',
-      quote: 'Los primeros 1.000 días de vida definen la base de la salud para toda la existencia.',
-      image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=700&q=80',
-      icon: '🩺',
-      theme: 'lilac',
-      actions: ['Controles médicos periódicos', 'Esquema completo de vacunación', 'Alimentación nutritiva y agua potable']
-    },
-    {
-      id: 2,
-      category: 'todos',
-      badge: 'Universal',
-      title: 'Derecho a la Identidad y a una Familia',
-      tagline: 'Tener un nombre, una nacionalidad y un hogar con amor',
-      description: 'Desde el momento de nacer, todo niño debe ser registrado gratuitamente, tener un nombre propio, pertenecer a una nacionalidad y contar con el cuidado de una familia que le brinde apego seguro y afecto sincero.',
-      quote: 'Una familia amorosa es el primer refugio y la mejor escuela de un niño.',
-      image: 'https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=700&q=80',
-      icon: '🌸',
-      theme: 'celeste',
-      actions: ['Inscripción en el registro civil al nacer', 'Crecer bajo el calor de un hogar protector', 'Preservación de sus lazos familiares y culturales']
-    },
-    {
-      id: 3,
-      category: 'infancia',
-      badge: 'Fundamental',
-      title: 'Derecho al Juego y a la Recreación',
-      tagline: 'Jugar no es perder el tiempo, es la forma en que los niños aprenden',
-      description: 'El juego estimula la creatividad, la coordinación motriz, la gestión de emociones y la interacción con sus pares. La Convención sobre los Derechos del Niño reconoce el juego como un derecho vital innegociable.',
-      quote: 'El juego es el trabajo más serio de la infancia.',
-      image: 'https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=80',
-      icon: '🪁',
-      theme: 'lilac',
-      actions: ['Espacios públicos seguros para jugar', 'Tiempo libre diario sin pantallas excesivas', 'Actividades artísticas, musicales y motoras']
-    },
-    {
-      id: 4,
-      category: 'ninez',
-      badge: 'Niñez (6 - 12 años)',
-      title: 'Derecho a la Educación Inclusiva y de Calidad',
-      tagline: 'Descubrir el mundo a través del conocimiento y la curiosidad',
-      description: 'Acceso a una educación gratuita, equitativa y adaptada a sus necesidades singulares. No solo transmite conocimientos, sino que enseña valores de empatía, convivencia pacífica, derechos humanos y respeto al medio ambiente.',
-      quote: 'La educación es el boleto hacia un futuro lleno de oportunidades.',
-      image: 'https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=80',
-      icon: '📚',
-      theme: 'celeste',
-      actions: ['Ingreso universal a centros educativos', 'Apoyo psicopedagógico sin exclusión', 'Fomento de la lectura y el pensamiento crítico']
-    },
-    {
-      id: 5,
-      category: 'todos',
-      badge: 'Protección Prioritaria',
-      title: 'Derecho a la Protección contra la Violencia',
-      tagline: 'Crecer libres de maltrato, humillación y explotación',
-      description: 'Protección integral ante cualquier tipo de violencia física, psicológica, negligencia o acoso. Los niños merecen disciplina positiva basada en el diálogo y límites claros, nunca en el dolor ni el castigo corporal.',
-      quote: 'Ninguna forma de violencia hacia un niño puede justificarse como método de crianza.',
-      image: 'https://images.unsplash.com/photo-1471286174890-9c112ffca56a?auto=format&fit=crop&w=700&q=80',
-      icon: '🛡️',
-      theme: 'lilac',
-      actions: ['Crianza libre de castigos físicos o gritos', 'Detección temprana y denuncia del maltrato', 'Entornos escolares seguros y libres de acoso']
-    },
-    {
-      id: 6,
-      category: 'ninez',
-      badge: 'Participación Ciudadana',
-      title: 'Derecho a Expresarse y ser Escuchados',
-      tagline: 'Su voz tiene valor en la familia, escuela y comunidad',
-      description: 'Los niños tienen derecho a formarse su propio juicio, emitir su opinión libremente y a que sus puntos de vista sean tomados en cuenta en todas las decisiones que afecten sus vidas, según su edad y madurez.',
-      quote: 'Escuchar a un niño con paciencia es enseñarle que su dignidad importa.',
-      image: 'https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=700&q=80',
-      icon: '🗣️',
-      theme: 'celeste',
-      actions: ['Diálogo abierto en el hogar', 'Consejos consultivos estudiantiles e infantiles', 'Respeto genuino a sus opiniones y dudas']
-    }
-  ]
-
-  const habits = [
-    { id: 1, title: 'Validar sus emociones a diario', desc: 'Escuchar sus alegrías, frustraciones y temores sin juzgar ni minimizar lo que siente.' },
-    { id: 2, title: 'Al menos 40 minutos de juego compartido', desc: 'Compartir juegos libres en el suelo o al aire libre, sin teléfonos ni distracciones.' },
-    { id: 3, title: 'Corregir con firmeza y cariño', desc: 'Establecer límites claros sin usar gritos, humillaciones ni castigos físicos.' },
-    { id: 4, title: 'Alimentación balanceada y descanso oportuno', desc: 'Respetar sus horarios de sueño y ofrecer frutas, verduras y agua fresca a diario.' },
-    { id: 5, title: 'Leer un cuento o conversar antes de dormir', desc: 'Fomenta el lenguaje, estimula la imaginación y fortalece el apego seguro.' }
-  ]
-
   const filteredRights = activeTab === 'todos'
     ? rightsList
-    : rightsList.filter(item => item.category === activeTab || item.category === 'todos')
+    : rightsList.filter((item) => item.category === activeTab || item.category === 'todos')
 
   return (
     <div className="page-wrapper">
-      {/* Top Banner */}
+      {/* Barra superior de mensaje */}
       <div className="top-banner">
         <span>✨ Garantizar los derechos en la primera infancia es la base de un mundo más justo y humano.</span>
       </div>
 
-      {/* Header / Navbar */}
+      {/* Navegación Principal */}
       <header className="navbar">
         <div className="nav-container">
           <a href="#" className="brand">
@@ -136,7 +49,7 @@ function App() {
         </div>
       </header>
 
-      {/* Hero Section */}
+      {/* Sección Hero */}
       <section id="hero" className="hero-section">
         <div className="hero-container">
           <div className="hero-content">
@@ -144,9 +57,11 @@ function App() {
               <span className="pill-dot"></span>
               <span>Protección, Amor y Juego para Cada Etapa</span>
             </div>
+
             <h1 className="hero-title">
               Cuidemos los <span className="highlight-lilac">Derechos</span> de la <span className="highlight-celeste">Primera Infancia</span> y la Niñez
             </h1>
+
             <p className="hero-description">
               Desde los primeros latidos hasta la adolescencia, cada niña y niño merece crecer en un entorno seguro, saludable y estimulante donde sus derechos sean respetados sin distinción.
             </p>
@@ -204,7 +119,7 @@ function App() {
         </div>
       </section>
 
-      {/* Section: Primera Infancia (0 a 5 años) */}
+      {/* Sección: Primera Infancia (0 a 5 años) */}
       <section id="primera-infancia" className="section-infancia">
         <div className="container">
           <div className="section-header text-center">
@@ -246,7 +161,7 @@ function App() {
         </div>
       </section>
 
-      {/* Section: Derechos Fundamentales */}
+      {/* Sección: Derechos Fundamentales */}
       <section id="derechos" className="section-derechos">
         <div className="container">
           <div className="section-header text-center">
@@ -304,6 +219,13 @@ function App() {
                     </ul>
                   </div>
 
+                  <button
+                    className="right-more-btn"
+                    onClick={() => setSelectedRight(item)}
+                  >
+                    Ver detalles completos ➜
+                  </button>
+
                   <blockquote className="right-quote">
                     "{item.quote}"
                   </blockquote>
@@ -314,7 +236,13 @@ function App() {
         </div>
       </section>
 
-      {/* Section: Decálogo de Crianza con Ternura */}
+      {/* Modal para detalles del derecho seleccionado */}
+      <RightModal
+        right={selectedRight}
+        onClose={() => setSelectedRight(null)}
+      />
+
+      {/* Sección: Decálogo de Crianza con Ternura */}
       <section id="decalogo" className="section-decalogo">
         <div className="container">
           <div className="decalogo-wrapper">
@@ -328,22 +256,22 @@ function App() {
               <div className="progress-box">
                 <div className="progress-header">
                   <span>Hábitos completados:</span>
-                  <strong>{completedCount} de {habits.length}</strong>
+                  <strong>{completedCount} de {habitsList.length}</strong>
                 </div>
                 <div className="progress-bar-bg">
                   <div
                     className="progress-bar-fill"
-                    style={{ width: `${(completedCount / habits.length) * 100}%` }}
+                    style={{ width: `${(completedCount / habitsList.length) * 100}%` }}
                   ></div>
                 </div>
-                {completedCount === habits.length && (
+                {completedCount === habitsList.length && (
                   <p className="congrats-msg">🎉 ¡Excelente! Estás construyendo un entorno altamente protector y lleno de amor.</p>
                 )}
               </div>
             </div>
 
             <div className="habits-list">
-              {habits.map((h) => {
+              {habitsList.map((h) => {
                 const isChecked = !!checkedHabits[h.id]
                 return (
                   <div
@@ -366,7 +294,7 @@ function App() {
         </div>
       </section>
 
-      {/* Section: Alerta y Líneas de Ayuda */}
+      {/* Sección: Alerta y Líneas de Ayuda */}
       <section id="contacto" className="section-help">
         <div className="container">
           <div className="help-card">

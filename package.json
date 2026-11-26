@@ -1,7 +1,8 @@
 {
-  "name": "ni-ezsegura",
+  "name": "nines-segura",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Sitio web interactivo sobre los derechos de la primera infancia y la niñez",
   "type": "module",
   "scripts": {
     "dev": "vite",
