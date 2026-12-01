@@ -58,26 +58,28 @@ function App() {
       <section id="hero" className="hero-section">
         <div className="hero-container">
           <div className="hero-content">
-            <div className="badge-pill">
-              <span className="pill-dot"></span>
-              <span>Protección Integral · Cero Castigo Corporal · Crianza con Ternura</span>
-            </div>
+            <div className="hero-intro">
+              <div className="badge-pill">
+                <span className="pill-dot"></span>
+                <span>Protección Integral · Cero Castigo Corporal · Crianza con Ternura</span>
+              </div>
 
-            <h1 className="hero-title">
-              Educar con <span className="highlight-lilac">Amor y Respeto</span>: Protegiendo a la Niñez de la <span className="highlight-celeste">Violencia</span>
-            </h1>
+              <h1 className="hero-title">
+                Educar con <span className="highlight-lilac">Amor y Respeto</span>: Protegiendo a la Niñez de la <span className="highlight-celeste">Violencia</span>
+              </h1>
 
-            <p className="hero-description">
-              Poner límites claros no requiere gritos, palmadas ni amenazas. Descubre cómo construir un hogar seguro donde niñas y niños crezcan con apego seguro, inteligencia emocional y libres de cualquier manifestación de violencia física o verbal.
-            </p>
+              <p className="hero-description">
+                Poner límites claros no requiere gritos, palmadas ni amenazas. Descubre cómo construir un hogar seguro donde niñas y niños crezcan con apego seguro, inteligencia emocional y libres de cualquier manifestación de violencia física o verbal.
+              </p>
 
-            <div className="hero-actions">
-              <a href="#situaciones" className="btn btn-primary">
-                ¿Qué hacer en vez de pegar o gritar? ➜
-              </a>
-              <a href="#crianza" className="btn btn-secondary">
-                Pilares de la Crianza Respetuosa
-              </a>
+              <div className="hero-actions">
+                <a href="#situaciones" className="btn btn-primary">
+                  ¿Qué hacer en vez de pegar o gritar? ➜
+                </a>
+                <a href="#crianza" className="btn btn-secondary">
+                  Pilares de la Crianza Respetuosa
+                </a>
+              </div>
             </div>
 
             <div className="hero-stats">
