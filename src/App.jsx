@@ -1,4 +1,6 @@
 import { useState } from 'react'
+import heroImg from './assets/hero-crianza.jpg'
+import ayudaImg from './assets/ayuda-familia.jpg'
 import {
   parentingPillars,
   violenceTypes,
@@ -103,8 +105,8 @@ function App() {
           <div className="hero-visual">
             <div className="hero-image-card">
               <img
-                src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=900&q=80"
-                alt="Madre acompañando con ternura y cariño a su hija pequeña"
+                src={heroImg}
+                alt="Madre arrodillada a la altura de su hijo sosteniendo sus manos con amor y sonriendo frente a frente"
                 className="hero-img"
               />
               <div className="floating-badge badge-top-right">
@@ -143,34 +145,42 @@ function App() {
                 key={p.id}
                 className={`pillar-card ${p.theme === 'lilac' ? 'theme-lilac' : 'theme-celeste'}`}
               >
-                <div className="pillar-header">
-                  <div className="pillar-icon-box">{p.icon}</div>
-                  <span className="pillar-pill">{p.theme === 'lilac' ? 'Conexión' : 'Estructura'}</span>
+                <div className="card-media">
+                  <img
+                    src={p.image}
+                    alt={p.imageAlt}
+                    className="card-media-img"
+                    style={{ objectPosition: p.imagePosition || 'center 20%' }}
+                  />
+                  <span className="card-media-pill">{p.theme === 'lilac' ? 'Conexión' : 'Estructura'}</span>
+                  <span className="card-media-icon">{p.icon}</span>
                 </div>
 
-                <h3 className="pillar-title">{p.title}</h3>
-                <p className="pillar-subtitle">{p.subtitle}</p>
-                <p className="pillar-summary">{p.summary}</p>
+                <div className="card-body-inner">
+                  <h3 className="pillar-title">{p.title}</h3>
+                  <p className="pillar-subtitle">{p.subtitle}</p>
+                  <p className="pillar-summary">{p.summary}</p>
 
-                <div className="pillar-actions-preview">
-                  <strong>Pautas clave:</strong>
-                  <ul>
-                    {p.actions.map((act, idx) => (
-                      <li key={idx}>✓ {act}</li>
-                    ))}
-                  </ul>
+                  <div className="pillar-actions-preview">
+                    <strong>Pautas clave:</strong>
+                    <ul>
+                      {p.actions.map((act, idx) => (
+                        <li key={idx}>✓ {act}</li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <button
+                    className="pillar-more-btn"
+                    onClick={() => setSelectedItem(p)}
+                  >
+                    Saber más sobre este pilar ➜
+                  </button>
+
+                  <blockquote className="pillar-quote">
+                    "{p.quote}"
+                  </blockquote>
                 </div>
-
-                <button
-                  className="pillar-more-btn"
-                  onClick={() => setSelectedItem(p)}
-                >
-                  Saber más sobre este pilar ➜
-                </button>
-
-                <blockquote className="pillar-quote">
-                  "{p.quote}"
-                </blockquote>
               </div>
             ))}
           </div>
@@ -194,34 +204,42 @@ function App() {
                 key={v.id}
                 className={`violence-card ${v.theme === 'lilac' ? 'theme-lilac' : 'theme-celeste'}`}
               >
-                <div className="violence-card-header">
-                  <span className="violence-icon">{v.icon}</span>
-                  <span className="violence-badge">{v.badge}</span>
+                <div className="card-media">
+                  <img
+                    src={v.image}
+                    alt={v.imageAlt}
+                    className="card-media-img"
+                    style={{ objectPosition: v.imagePosition || 'center 20%' }}
+                  />
+                  <span className="violence-badge card-media-badge">{v.badge}</span>
+                  <span className="card-media-icon">{v.icon}</span>
                 </div>
 
-                <h3 className="violence-title">{v.title}</h3>
-                <p className="violence-desc">{v.description}</p>
+                <div className="card-body-inner">
+                  <h3 className="violence-title">{v.title}</h3>
+                  <p className="violence-desc">{v.description}</p>
 
-                <div className="violence-impact">
-                  <strong>Impacto biológico y emocional:</strong>
-                  <p>{v.impact}</p>
+                  <div className="violence-impact">
+                    <strong>Impacto biológico y emocional:</strong>
+                    <p>{v.impact}</p>
+                  </div>
+
+                  <div className="violence-signs">
+                    <strong>Señales de alerta:</strong>
+                    <ul>
+                      {v.signs.map((s, idx) => (
+                        <li key={idx}>⚠️ {s}</li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <button
+                    className="violence-more-btn"
+                    onClick={() => setSelectedItem(v)}
+                  >
+                    Detalles y cómo actuar ➜
+                  </button>
                 </div>
-
-                <div className="violence-signs">
-                  <strong>Señales de alerta:</strong>
-                  <ul>
-                    {v.signs.map((s, idx) => (
-                      <li key={idx}>⚠️ {s}</li>
-                    ))}
-                  </ul>
-                </div>
-
-                <button
-                  className="violence-more-btn"
-                  onClick={() => setSelectedItem(v)}
-                >
-                  Detalles y cómo actuar ➜
-                </button>
               </div>
             ))}
           </div>
@@ -409,6 +427,13 @@ function App() {
             </div>
 
             <div className="help-card-side">
+              <div className="help-photo-box">
+                <img
+                  src={ayudaImg}
+                  alt="Familia y comunidad sonriendo y protegiendo con cariño a un niño pequeño"
+                  className="help-photo-img"
+                />
+              </div>
               <div className="help-callout">
                 <h3>El Principio de Interés Superior</h3>
                 <p>

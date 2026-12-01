@@ -1,3 +1,12 @@
+import pilarConectarImg from '../assets/pilar-conectar.jpg'
+import pilarLimitesImg from '../assets/pilar-limites.jpg'
+import pilarEmocionesImg from '../assets/pilar-emociones.jpg'
+import pilarModeloImg from '../assets/pilar-modelo.jpg'
+import prevFisicaImg from '../assets/prev-fisica.jpg'
+import prevPsicologicaImg from '../assets/prev-psicologica.jpg'
+import prevNegligenciaImg from '../assets/prev-negligencia.jpg'
+import prevDigitalImg from '../assets/prev-digital.jpg'
+
 /**
  * Datos y recursos enfocados en la Prevención de la Violencia y la Crianza Respetuosa
  */
@@ -8,6 +17,9 @@ export const parentingPillars = [
     id: 1,
     icon: '🤝',
     theme: 'lilac',
+    image: pilarConectarImg,
+    imageAlt: 'Padre arrodillado a la altura de su hijo abrazándolo con ternura y mirándolo a los ojos',
+    imagePosition: 'center 20%',
     title: 'Conectar antes de Corregir',
     subtitle: 'El apego seguro como base de la cooperación',
     summary: 'Un niño que se siente comprendido y a salvo está biológicamente más dispuesto a escuchar y aprender.',
@@ -23,6 +35,9 @@ export const parentingPillars = [
     id: 2,
     icon: '🛡️',
     theme: 'celeste',
+    image: pilarLimitesImg,
+    imageAlt: 'Madre guiando con calma y sonrisa a su hija pequeña mientras ordenan bloques de madera',
+    imagePosition: 'center 20%',
     title: 'Límites Claros sin Violencia',
     subtitle: 'Firmeza con ternura, nunca con humillación',
     summary: 'Los límites no son castigos; son vallas de contención que le dan seguridad y estructura al niño.',
@@ -38,6 +53,9 @@ export const parentingPillars = [
     id: 3,
     icon: '🧠',
     theme: 'lilac',
+    image: pilarEmocionesImg,
+    imageAlt: 'Madre escuchando con atención y empatía a su hijo mientras dibuja sus emociones',
+    imagePosition: 'center 20%',
     title: 'Validación Emocional',
     subtitle: 'Todas las emociones son válidas, no todas las conductas',
     summary: 'Permitir que exprese enojo, frustración o tristeza sin castigarlo por sentir.',
@@ -53,6 +71,9 @@ export const parentingPillars = [
     id: 4,
     icon: '🌱',
     theme: 'celeste',
+    image: pilarModeloImg,
+    imageAlt: 'Madre y padre sonriendo junto a su hija mientras comparten la lectura de un cuento en casa',
+    imagePosition: 'center 20%',
     title: 'El Adulto como Modelo',
     subtitle: 'Educar con el ejemplo diario',
     summary: 'Los niños aprenden mucho más de lo que ven en nosotros que de lo que les decimos.',
@@ -74,6 +95,9 @@ export const violenceTypes = [
     badge: 'Cero Tolerancia',
     icon: '🚫',
     theme: 'lilac',
+    image: prevFisicaImg,
+    imageAlt: 'Madre tomando suavemente las manos de su hija pequeña con amor y protección',
+    imagePosition: 'center 20%',
     description: 'Cualquier castigo en el que se utilice la fuerza física con la intención de causar cierto grado de dolor o malestar, por leve que sea (palmadas, golpes, tirones de pelo, sacudidas o quemaduras).',
     impact: 'Genera miedo crónico, eleva el cortisol, altera el desarrollo de la amígdala cerebral y normaliza la agresión en sus relaciones futuras.',
     signs: ['Moretones, quemaduras o marcas inexplicables', 'Sobresalto o miedo ante movimientos bruscos de adultos', 'Comportamientos agresivos hacia compañeros o animales']
@@ -84,6 +108,9 @@ export const violenceTypes = [
     badge: 'Heridas Invisibles',
     icon: '🗣️',
     theme: 'celeste',
+    image: prevPsicologicaImg,
+    imageAlt: 'Madre sonriendo frente a frente con su bebé en un ambiente de afecto y palabras suaves',
+    imagePosition: 'center 25%',
     description: 'Gritos sistemáticos, insultos, comparaciones denigrantes ("mira a tu hermano"), amenazas de abandono ("si no te portas bien te voy a regalar"), humillaciones públicas o indiferencia afectiva.',
     impact: 'Destruye la autoestima, produce ansiedad infantil, depresión, dificultades de socialización e inseguridad profunda en la edad adulta.',
     signs: ['Aislamiento repentino o mutismo selectivo', 'Baja autoestima y búsqueda constante de aprobación', 'Tristeza prolongada, llanto recurrente sin motivo aparente']
@@ -94,6 +121,9 @@ export const violenceTypes = [
     badge: 'Desprotección',
     icon: '⚠️',
     theme: 'lilac',
+    image: prevNegligenciaImg,
+    imageAlt: 'Pediatra atendiendo con amabilidad a una niña durante su control médico de salud',
+    imagePosition: 'center 15%',
     description: 'Falta de atención médica oportuna, privación de alimentos o agua, falta de higiene, falta de supervisión adecuada o dejar a menores sin cuidado adulto en situaciones de riesgo.',
     impact: 'Desnutrición, retraso en el crecimiento y neurodesarrollo, deserción escolar y exposición a accidentes graves o abusos.',
     signs: ['Pérdida de peso o señales visibles de desnutrición', 'Falta recurrente a la escuela o a controles médicos', 'Ropa inadecuada para el clima o falta notable de higiene']
@@ -104,6 +134,9 @@ export const violenceTypes = [
     badge: 'Prevención Activa',
     icon: '📱',
     theme: 'celeste',
+    image: prevDigitalImg,
+    imageAlt: 'Niños utilizando tabletas educativas en un entorno escolar seguro y supervisado',
+    imagePosition: 'center 20%',
     description: 'Exposición a ciberacoso, intimidación entre pares, grooming, o exposición temprana a violencia explícita a través de pantallas y redes sociales sin supervisión.',
     impact: 'Aislamiento social, trastornos del sueño, fobia escolar, cambios bruscos de humor y riesgo de autolesiones.',
     signs: ['Angustia notable al usar o dejar el teléfono o tablet', 'Resistencia inexplicable a asistir a la escuela', 'Baja repentina en el rendimiento académico']

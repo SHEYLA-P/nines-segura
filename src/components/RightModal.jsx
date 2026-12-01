@@ -21,6 +21,15 @@ export default function RightModal({ item, onClose }) {
         </div>
 
         <div className="modal-body">
+          {item.image && (
+            <img
+              src={item.image}
+              alt={item.imageAlt || item.title}
+              className="modal-img"
+              style={{ objectPosition: item.imagePosition || 'center 20%' }}
+            />
+          )}
+
           {item.subtitle && <p className="modal-tagline">{item.subtitle}</p>}
           <p className="modal-desc">{item.summary || item.description}</p>
 
