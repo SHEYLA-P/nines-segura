@@ -15,18 +15,18 @@
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 20px;
 }
 
 /* Banner Superior */
 .top-banner {
   background: linear-gradient(90deg, #d6bbfb 0%, #7dd3fc 100%);
   color: #271d38;
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 700;
   text-align: center;
-  padding: 9px 16px;
-  letter-spacing: 0.2px;
+  padding: 7px 14px;
+  line-height: 1.35;
 }
 
 /* Navbar */
@@ -34,7 +34,7 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-soft);
@@ -44,7 +44,7 @@
 .nav-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 14px 24px;
+  padding: 12px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -53,16 +53,16 @@
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   text-decoration: none;
 }
 
 .brand-icon {
-  font-size: 1.8rem;
+  font-size: 1.55rem;
   background: linear-gradient(135deg, #f3ebff 0%, #e0f2fe 100%);
   border: 1px solid #d6bbfb;
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -72,7 +72,7 @@
 
 .brand-title {
   display: block;
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 800;
   font-family: var(--font-display);
   color: var(--pastel-lilac-800);
@@ -81,20 +81,20 @@
 
 .brand-subtitle {
   display: block;
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   color: var(--pastel-celeste-800);
   font-weight: 700;
-  letter-spacing: 0.4px;
+  letter-spacing: 0.3px;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 22px;
+  gap: 20px;
 }
 
 .nav-links a {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 600;
   color: var(--text-secondary);
   transition: all 0.2s ease;
@@ -107,7 +107,7 @@
 .nav-btn {
   background: linear-gradient(135deg, #e8d7ff 0%, #bae6fd 100%) !important;
   color: #3b2a63 !important;
-  padding: 8px 18px;
+  padding: 8px 16px;
   border-radius: 999px;
   border: 1.5px solid #d6bbfb;
   font-weight: 700 !important;
@@ -124,7 +124,7 @@
    HERO SECTION
    ========================================================= */
 .hero-section {
-  padding: 70px 0 60px;
+  padding: 44px 0 46px;
   background: radial-gradient(circle at 10% 20%, rgba(243, 235, 255, 0.85) 0%, transparent 45%),
               radial-gradient(circle at 90% 70%, rgba(224, 242, 254, 0.85) 0%, transparent 45%);
 }
@@ -132,26 +132,26 @@
 .hero-container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 20px;
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   align-items: center;
-  gap: 48px;
+  gap: 36px;
 }
 
 .badge-pill {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 8px 18px;
+  padding: 6px 14px;
   background: #ffffff;
   border: 1px solid var(--pastel-lilac-300);
   border-radius: 999px;
-  font-size: 0.86rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--pastel-lilac-800);
   box-shadow: var(--shadow-sm);
-  margin-bottom: 28px;
+  margin-bottom: 14px;
 }
 
 .pill-dot {
@@ -159,6 +159,7 @@
   height: 8px;
   background-color: #38bdf8;
   border-radius: 50%;
+  flex-shrink: 0;
   animation: pulse 2s infinite;
 }
 
@@ -169,12 +170,12 @@
 }
 
 .hero-title {
-  font-size: 3.1rem;
+  font-size: 2.85rem;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.15;
   color: var(--text-primary);
   font-family: var(--font-display);
-  margin-bottom: 28px;
+  margin-bottom: 14px;
 }
 
 .highlight-lilac {
@@ -190,17 +191,17 @@
 }
 
 .hero-description {
-  font-size: 1.12rem;
+  font-size: 1.05rem;
   color: var(--text-secondary);
-  line-height: 1.65;
-  margin-bottom: 30px;
+  line-height: 1.52;
+  margin-bottom: 22px;
   max-width: 580px;
 }
 
 .hero-actions {
   display: flex;
-  gap: 16px;
-  margin-bottom: 36px;
+  gap: 12px;
+  margin-bottom: 24px;
   flex-wrap: wrap;
 }
 
@@ -208,13 +209,14 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 14px 26px;
-  font-size: 0.98rem;
+  padding: 13px 22px;
+  font-size: 0.95rem;
   font-weight: 700;
   border-radius: 14px;
   transition: all 0.25s ease;
   text-decoration: none;
   cursor: pointer;
+  text-align: center;
 }
 
 .btn-primary {
@@ -229,15 +231,15 @@
 }
 
 .btn-secondary {
-  background: #ffffff;
+  background: var(--pastel-celeste-50);
   color: var(--pastel-celeste-800);
-  border: 2px solid var(--pastel-celeste-200);
+  border: 2px solid var(--pastel-celeste-300);
   box-shadow: var(--shadow-sm);
 }
 
 .btn-secondary:hover {
-  background: var(--pastel-celeste-50);
-  border-color: var(--pastel-celeste-300);
+  background: var(--pastel-celeste-100);
+  border-color: var(--pastel-celeste-400);
   transform: translateY(-2px);
 }
 
@@ -357,13 +359,13 @@
    SECCIÓN 1: PILARES DE LA CRIANZA RESPETUOSA
    ========================================================= */
 .section-crianza {
-  padding: 105px 0;
+  padding: 56px 0;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(243, 235, 255, 0.45) 100%);
 }
 
 .section-header {
-  max-width: 780px;
-  margin: 0 auto 65px;
+  max-width: 760px;
+  margin: 0 auto 32px;
 }
 
 .text-center {
@@ -372,13 +374,13 @@
 
 .section-tag {
   display: inline-block;
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 1.2px;
-  padding: 6px 16px;
+  letter-spacing: 1px;
+  padding: 5px 14px;
   border-radius: 999px;
-  margin-bottom: 22px;
+  margin-bottom: 10px;
 }
 
 .tag-lilac {
@@ -394,30 +396,30 @@
 }
 
 .section-header h2 {
-  font-size: 2.35rem;
+  font-size: 2.15rem;
   font-family: var(--font-display);
   font-weight: 800;
   color: var(--text-primary);
-  margin-bottom: 22px;
-  line-height: 1.3;
+  margin-bottom: 10px;
+  line-height: 1.2;
 }
 
 .section-subtitle {
-  font-size: 1.08rem;
+  font-size: 1.02rem;
   color: var(--text-secondary);
-  line-height: 1.7;
+  line-height: 1.5;
 }
 
 .pillars-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
+  gap: 22px;
 }
 
 .pillar-card {
   background: #ffffff;
-  border-radius: 24px;
-  padding: 36px 32px;
+  border-radius: 22px;
+  padding: 24px;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
@@ -443,17 +445,17 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 22px;
+  margin-bottom: 12px;
 }
 
 .pillar-icon-box {
-  width: 54px;
-  height: 54px;
-  border-radius: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.85rem;
+  font-size: 1.65rem;
   background: #ffffff;
   box-shadow: var(--shadow-sm);
 }
@@ -467,9 +469,9 @@
 }
 
 .pillar-pill {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  padding: 5px 14px;
+  padding: 4px 12px;
   border-radius: 999px;
   background: #ffffff;
   border: 1px solid #e0d5f3;
@@ -477,19 +479,19 @@
 }
 
 .pillar-title {
-  font-size: 1.38rem;
+  font-size: 1.28rem;
   font-weight: 800;
   font-family: var(--font-display);
   color: var(--text-primary);
-  margin-top: 6px;
-  margin-bottom: 8px;
+  margin-top: 0;
+  margin-bottom: 4px;
 }
 
 .pillar-subtitle {
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 700;
   color: var(--pastel-lilac-600);
-  margin-bottom: 18px;
+  margin-bottom: 10px;
 }
 
 .theme-celeste .pillar-subtitle {
@@ -497,25 +499,25 @@
 }
 
 .pillar-summary {
-  font-size: 0.94rem;
+  font-size: 0.93rem;
   color: var(--text-secondary);
-  line-height: 1.55;
-  margin-bottom: 18px;
+  line-height: 1.48;
+  margin-bottom: 12px;
 }
 
 .pillar-actions-preview {
   background: rgba(255, 255, 255, 0.8);
   border: 1px solid var(--border-soft);
   border-radius: 14px;
-  padding: 14px 16px;
-  margin-bottom: 18px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
 }
 
 .pillar-actions-preview strong {
   display: block;
   font-size: 0.82rem;
   color: var(--text-primary);
-  margin-bottom: 6px;
+  margin-bottom: 5px;
 }
 
 .pillar-actions-preview ul {
@@ -527,7 +529,7 @@
 .pillar-actions-preview li {
   font-size: 0.82rem;
   color: var(--text-secondary);
-  margin-bottom: 4px;
+  margin-bottom: 3px;
 }
 
 .pillar-more-btn {
@@ -538,7 +540,7 @@
   border-radius: 12px;
   font-size: 0.85rem;
   font-weight: 700;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   transition: all 0.2s ease;
   cursor: pointer;
   text-align: center;
@@ -562,7 +564,7 @@
 .pillar-quote {
   margin-top: auto;
   font-style: italic;
-  font-size: 0.85rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
   border-left: 3px solid var(--pastel-lilac-300);
   padding-left: 10px;
@@ -576,20 +578,20 @@
    SECCIÓN 2: TIPOS DE VIOLENCIA Y SEÑALES
    ========================================================= */
 .section-violencia {
-  padding: 105px 0;
+  padding: 56px 0;
   background: linear-gradient(180deg, rgba(243, 235, 255, 0.45) 0%, rgba(224, 242, 254, 0.4) 100%);
 }
 
 .violence-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 32px;
+  gap: 22px;
 }
 
 .violence-card {
   background: #ffffff;
-  border-radius: 24px;
-  padding: 34px;
+  border-radius: 22px;
+  padding: 24px;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
@@ -613,17 +615,17 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
 }
 
 .violence-icon {
-  font-size: 2.1rem;
+  font-size: 1.85rem;
 }
 
 .violence-badge {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  padding: 5px 14px;
+  padding: 4px 12px;
   border-radius: 999px;
   background: #fdf2f2;
   color: #991b1b;
@@ -631,48 +633,48 @@
 }
 
 .violence-title {
-  font-size: 1.3rem;
+  font-size: 1.24rem;
   font-weight: 800;
   font-family: var(--font-display);
   color: var(--text-primary);
-  margin-top: 6px;
-  margin-bottom: 14px;
+  margin-top: 0;
+  margin-bottom: 8px;
 }
 
 .violence-desc {
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
-  line-height: 1.6;
-  margin-bottom: 18px;
+  line-height: 1.48;
+  margin-bottom: 12px;
 }
 
 .violence-impact {
   background: #fff8f8;
   border-left: 3px solid #f87171;
-  padding: 12px 16px;
+  padding: 10px 14px;
   border-radius: 0 10px 10px 0;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 
 .violence-impact strong {
   display: block;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: #991b1b;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .violence-impact p {
-  font-size: 0.86rem;
+  font-size: 0.85rem;
   color: #4b5563;
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .violence-signs {
   background: var(--pastel-lilac-50);
   border-radius: 14px;
-  padding: 14px 16px;
-  margin-bottom: 22px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
 }
 
 .theme-celeste .violence-signs {
@@ -681,9 +683,9 @@
 
 .violence-signs strong {
   display: block;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   color: var(--text-primary);
-  margin-bottom: 8px;
+  margin-bottom: 5px;
 }
 
 .violence-signs ul {
@@ -693,9 +695,9 @@
 }
 
 .violence-signs li {
-  font-size: 0.82rem;
+  font-size: 0.81rem;
   color: var(--text-secondary);
-  margin-bottom: 5px;
+  margin-bottom: 3px;
 }
 
 .violence-more-btn {
@@ -703,9 +705,9 @@
   background: #ffffff;
   color: var(--pastel-lilac-800);
   border: 1.5px solid var(--pastel-lilac-300);
-  padding: 10px 16px;
+  padding: 9px 14px;
   border-radius: 12px;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -726,21 +728,21 @@
    SECCIÓN 3: SITUACIONES COTIDIANAS (INTERACTIVO)
    ========================================================= */
 .section-situaciones {
-  padding: 105px 0;
+  padding: 56px 0;
   background: #ffffff;
 }
 
 .case-tab-buttons {
   display: flex;
   justify-content: center;
-  gap: 14px;
-  margin-top: 36px;
+  gap: 10px;
+  margin-top: 20px;
   flex-wrap: wrap;
 }
 
 .case-tab-btn {
-  padding: 11px 22px;
-  font-size: 0.92rem;
+  padding: 9px 18px;
+  font-size: 0.88rem;
   font-weight: 700;
   border-radius: 999px;
   background: #ffffff;
@@ -763,50 +765,50 @@
 }
 
 .case-display-card {
-  margin-top: 48px;
+  margin-top: 24px;
   background: linear-gradient(180deg, #faf7ff 0%, #f0f9ff 100%);
   border: 2px solid var(--pastel-lilac-200);
-  border-radius: 32px;
-  padding: 44px;
+  border-radius: 26px;
+  padding: 28px;
   box-shadow: var(--shadow-md);
 }
 
 .case-scenario-box {
   background: #ffffff;
-  border-radius: 20px;
-  padding: 22px 28px;
+  border-radius: 16px;
+  padding: 16px 20px;
   border: 1.5px solid var(--pastel-lilac-200);
-  margin-bottom: 34px;
+  margin-bottom: 20px;
 }
 
 .scenario-label {
   display: inline-block;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   color: var(--pastel-lilac-800);
   text-transform: uppercase;
-  letter-spacing: 0.8px;
-  margin-bottom: 10px;
+  letter-spacing: 0.6px;
+  margin-bottom: 4px;
 }
 
 .scenario-text {
-  font-size: 1.2rem;
+  font-size: 1.08rem;
   font-weight: 700;
   color: var(--text-primary);
   font-style: italic;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .case-comparison-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px;
+  gap: 20px;
 }
 
 .comparison-side {
   background: #ffffff;
-  border-radius: 22px;
-  padding: 28px;
+  border-radius: 18px;
+  padding: 20px;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
@@ -825,18 +827,18 @@
 .side-header {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 22px;
-  padding-bottom: 16px;
+  gap: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
   border-bottom: 1px solid #f0f0f0;
 }
 
 .side-icon {
-  font-size: 1.45rem;
+  font-size: 1.35rem;
 }
 
 .side-header h3 {
-  font-size: 1.15rem;
+  font-size: 1.08rem;
   font-weight: 800;
   font-family: var(--font-display);
 }
@@ -850,17 +852,17 @@
 }
 
 .side-action {
-  font-size: 0.98rem;
+  font-size: 0.94rem;
   color: var(--text-primary);
-  line-height: 1.6;
-  margin-bottom: 22px;
+  line-height: 1.5;
+  margin-bottom: 14px;
   font-weight: 500;
 }
 
 .side-consequence {
   margin-top: auto;
-  padding: 16px;
-  border-radius: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
 }
 
 .side-negative .side-consequence {
@@ -869,17 +871,17 @@
 }
 
 .side-negative .side-consequence strong {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   color: #991b1b;
   display: block;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .side-negative .side-consequence p {
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   color: #7f1d1d;
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 .side-positive .side-consequence {
@@ -888,36 +890,36 @@
 }
 
 .side-positive .side-consequence strong {
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   color: #3730a3;
   display: block;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .side-positive .side-consequence p {
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   color: #312e81;
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.45;
 }
 
 /* =========================================================
    SECCIÓN 4: MITOS Y REALIDADES
    ========================================================= */
 .section-mitos {
-  padding: 105px 0;
+  padding: 56px 0;
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.5) 0%, rgba(243, 235, 255, 0.4) 100%);
 }
 
 .myths-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
+  gap: 22px;
 }
 
 .myth-card {
   background: #ffffff;
-  border-radius: 22px;
+  border-radius: 20px;
   overflow: hidden;
   box-shadow: var(--shadow-sm);
   border: 1.5px solid var(--pastel-lilac-200);
@@ -927,51 +929,51 @@
 
 .myth-top {
   background: #faf5ff;
-  padding: 24px 26px 20px;
+  padding: 16px 20px;
   border-bottom: 1px dashed var(--pastel-lilac-300);
 }
 
 .myth-label {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 800;
   color: #7e22ce;
   background: #f3e8ff;
-  padding: 4px 12px;
+  padding: 3px 10px;
   border-radius: 999px;
-  margin-bottom: 12px;
+  margin-bottom: 6px;
 }
 
 .myth-text {
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   font-weight: 700;
   color: #581c87;
   font-style: italic;
   margin: 0;
-  line-height: 1.45;
+  line-height: 1.4;
 }
 
 .fact-bottom {
-  padding: 24px 26px;
+  padding: 16px 20px;
   background: #ffffff;
   flex-grow: 1;
 }
 
 .fact-label {
   display: inline-block;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 800;
   color: #0369a1;
   background: #e0f2fe;
-  padding: 4px 12px;
+  padding: 3px 10px;
   border-radius: 999px;
-  margin-bottom: 12px;
+  margin-bottom: 6px;
 }
 
 .fact-text {
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   color: var(--text-secondary);
-  line-height: 1.6;
+  line-height: 1.5;
   margin: 0;
 }
 
@@ -979,30 +981,30 @@
    SECCIÓN 5: COMPROMISO POR LA NO VIOLENCIA
    ========================================================= */
 .section-compromiso {
-  padding: 105px 0;
+  padding: 56px 0;
   background: #ffffff;
 }
 
 .compromiso-wrapper {
   display: grid;
   grid-template-columns: 1fr 1.2fr;
-  gap: 52px;
+  gap: 36px;
   align-items: center;
 }
 
 .compromiso-info h2 {
-  font-size: 2.35rem;
+  font-size: 2.15rem;
   font-family: var(--font-display);
   font-weight: 800;
-  margin-bottom: 22px;
-  line-height: 1.25;
+  margin-bottom: 12px;
+  line-height: 1.2;
 }
 
 .compromiso-info p {
   color: var(--text-secondary);
-  font-size: 1.06rem;
-  line-height: 1.65;
-  margin-bottom: 34px;
+  font-size: 1.02rem;
+  line-height: 1.52;
+  margin-bottom: 20px;
 }
 
 .progress-box {
@@ -1115,16 +1117,16 @@
    SECCIÓN 6: ALERTA Y LÍNEAS DE AYUDA
    ========================================================= */
 .section-help {
-  padding: 60px 0 80px;
+  padding: 40px 0 56px;
 }
 
 .help-card {
   background: linear-gradient(135deg, #e8d7ff 0%, #bae6fd 100%);
-  border-radius: 32px;
-  padding: 48px;
+  border-radius: 28px;
+  padding: 36px;
   display: grid;
   grid-template-columns: 1.2fr 0.8fr;
-  gap: 40px;
+  gap: 28px;
   align-items: center;
   box-shadow: var(--shadow-md);
   border: 2px solid #ffffff;
@@ -1134,82 +1136,82 @@
   display: inline-block;
   background: #ffffff;
   color: var(--pastel-lilac-800);
-  font-size: 0.84rem;
+  font-size: 0.8rem;
   font-weight: 800;
-  padding: 6px 16px;
+  padding: 5px 14px;
   border-radius: 999px;
-  margin-bottom: 22px;
+  margin-bottom: 10px;
 }
 
 .help-content h2 {
-  font-size: 2.2rem;
+  font-size: 2rem;
   font-family: var(--font-display);
   font-weight: 800;
   color: #2b1f42;
-  margin-bottom: 22px;
-  line-height: 1.25;
+  margin-bottom: 10px;
+  line-height: 1.2;
 }
 
 .help-content p {
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   color: #483a63;
-  line-height: 1.65;
-  margin-bottom: 30px;
+  line-height: 1.55;
+  margin-bottom: 18px;
 }
 
 .help-channels {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 10px;
 }
 
 .channel-box {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   background: rgba(255, 255, 255, 0.9);
-  padding: 16px 22px;
-  border-radius: 18px;
+  padding: 12px 18px;
+  border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
 .channel-icon {
-  font-size: 1.8rem;
+  font-size: 1.65rem;
 }
 
 .channel-box strong {
   display: block;
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   color: #2b1f42;
-  margin-bottom: 3px;
+  margin-bottom: 2px;
 }
 
 .channel-box p {
-  font-size: 0.84rem;
+  font-size: 0.83rem;
   color: #5d4e7a;
   margin: 0;
 }
 
 .help-callout {
   background: #ffffff;
-  padding: 36px;
-  border-radius: 24px;
+  padding: 26px;
+  border-radius: 22px;
   box-shadow: var(--shadow-sm);
   border: 1.5px solid var(--pastel-lilac-200);
 }
 
 .help-callout h3 {
-  font-size: 1.25rem;
+  font-size: 1.18rem;
   font-weight: 800;
   color: var(--pastel-lilac-800);
-  margin-bottom: 18px;
+  margin-bottom: 10px;
 }
 
 .help-callout p {
-  font-size: 0.95rem;
+  font-size: 0.93rem;
   color: var(--text-secondary);
-  line-height: 1.65;
-  margin-bottom: 16px;
+  line-height: 1.55;
+  margin-bottom: 12px;
 }
 
 .callout-source {
@@ -1519,7 +1521,7 @@
   .hero-container {
     grid-template-columns: 1fr;
     text-align: center;
-    gap: 40px;
+    gap: 28px;
   }
 
   .hero-description {
@@ -1536,7 +1538,7 @@
   }
 
   .hero-img {
-    height: 340px;
+    height: 300px;
   }
 
   .pillars-grid,
@@ -1548,35 +1550,167 @@
 
   .compromiso-wrapper {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 28px;
   }
 
   .help-card {
     grid-template-columns: 1fr;
-    padding: 32px;
+    padding: 28px;
   }
 }
 
 @media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .top-banner {
+    font-size: 0.74rem;
+    padding: 6px 10px;
+    line-height: 1.3;
+  }
+
+  .nav-container {
+    padding: 9px 16px;
+  }
+
+  .brand-icon {
+    width: 34px;
+    height: 34px;
+    font-size: 1.3rem;
+  }
+
+  .brand-title {
+    font-size: 1.12rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.66rem;
+  }
+
   .nav-links {
     display: none;
   }
 
+  .hero-section {
+    padding: 16px 0 28px;
+  }
+
+  .hero-container {
+    padding: 0 16px;
+    gap: 22px;
+  }
+
+  .badge-pill {
+    font-size: 0.73rem;
+    padding: 5px 11px;
+    margin-bottom: 10px;
+  }
+
   .hero-title {
-    font-size: 2.2rem;
+    font-size: 1.62rem;
+    line-height: 1.18;
+    margin-bottom: 10px;
+  }
+
+  .hero-description {
+    font-size: 0.92rem;
+    line-height: 1.44;
+    margin-bottom: 14px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 0.92rem;
   }
 
   .hero-stats {
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+
+  .stat-label {
+    max-width: none;
   }
 
   .stat-divider {
     display: none;
   }
 
+  .hero-img {
+    height: 240px;
+  }
+
+  .section-crianza,
+  .section-violencia,
+  .section-situaciones,
+  .section-mitos,
+  .section-compromiso {
+    padding: 36px 0;
+  }
+
+  .section-header {
+    margin: 0 auto 24px;
+  }
+
+  .section-header h2 {
+    font-size: 1.58rem;
+    margin-bottom: 8px;
+  }
+
+  .section-subtitle {
+    font-size: 0.94rem;
+    line-height: 1.48;
+  }
+
+  .pillar-card,
+  .violence-card {
+    padding: 20px;
+  }
+
+  .case-display-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .case-scenario-box {
+    padding: 14px 16px;
+    margin-bottom: 16px;
+  }
+
+  .comparison-side {
+    padding: 16px;
+  }
+
+  .section-help {
+    padding: 28px 0 40px;
+  }
+
+  .help-card {
+    padding: 22px 18px;
+    gap: 20px;
+    border-radius: 22px;
+  }
+
+  .help-content h2 {
+    font-size: 1.55rem;
+  }
+
+  .help-callout {
+    padding: 20px;
+  }
+
   .footer-content {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 24px;
   }
 }
